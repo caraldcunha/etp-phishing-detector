@@ -28,7 +28,8 @@ flowchart LR
     H[Gradio Web UI] <--> D
     ```
     
-##  **Screenshots**
+  
+  Screenshots
 
 1. UiPath Studio Workflow
 <img width="1132" height="757" alt="Screenshot 2026-12-07 215256" src="https://github.com/user-attachments/assets/c9f58828-6528-4a46-910d-e8dd3828146b" />
